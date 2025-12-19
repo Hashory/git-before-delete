@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Test artifacts
+temp_test_workspace/
+sample_data/
+.pytest_cache/
+
+# linter/formatter
+.ruff_cache
